@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.env*
+*.xlsx
+*.xls
+*.csv
+*.html
+*.db
+*.sqlite*
+private/
+output/
+!examples/demo.csv
+!examples/demo.html

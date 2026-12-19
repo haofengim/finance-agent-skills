@@ -1,0 +1,4 @@
+interface:
+  display_name: "月度利润复核"
+  short_description: "比较相邻月份利润，拆分收入、成本及费用影响，定位需核查的费用变化"
+  default_prompt: "使用 $monthly-profit-review 比较这两个月的经营明细，找出利润变化的主要原因和待核查费用。"
